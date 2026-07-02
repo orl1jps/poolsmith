@@ -4,12 +4,28 @@
 // Render server-side passing the public Turnstile key:
 //   <ContactForm siteKey={process.env.TURNSTILE_SITE_KEY} />
 
-import { useActionState, useEffect, useRef } from "react";
+import { useActionState, useCallback, useEffect, useRef } from "react";
 import { useFormStatus } from "react-dom";
 import Script from "next/script";
 import { submitContact } from "@/app/actions";
 import { CONTACT_INITIAL, HONEYPOT_FIELD } from "@/lib/contact-state";
 import styles from "./ContactForm.module.css";
+
+// Minimal shape of the Cloudflare Turnstile global we rely on.
+type TurnstileApi = {
+  render: (
+    el: HTMLElement,
+    opts: { sitekey: string; theme?: string }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId?: string) => void;
+};
+
+declare global {
+  interface Window {
+    turnstile?: TurnstileApi;
+  }
+}
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -34,11 +50,42 @@ export function ContactForm({
 }) {
   const [state, action] = useActionState(submitContact, CONTACT_INITIAL);
   const formRef = useRef<HTMLFormElement>(null);
+  const widgetRef = useRef<HTMLDivElement>(null);
+  const widgetIdRef = useRef<string | null>(null);
+
+  // Explicitly render the widget. We can't rely on Cloudflare's implicit
+  // auto-scan: it only fires once when api.js executes, which races React
+  // mounting the container — the widget silently fails to appear on first
+  // load and only shows after a refresh once api.js is cached. Rendering
+  // explicitly (from Script onReady and on mount, whichever wins) removes
+  // the race. Guarded so we render exactly once.
+  const renderWidget = useCallback(() => {
+    if (!siteKey || widgetIdRef.current || !widgetRef.current) return;
+    if (!window.turnstile) return;
+    widgetIdRef.current = window.turnstile.render(widgetRef.current, {
+      sitekey: siteKey,
+      theme: "light",
+    });
+  }, [siteKey]);
+
+  // If api.js was already loaded (e.g. client-side nav back to this page),
+  // render immediately on mount; otherwise Script's onReady will call it.
+  useEffect(() => {
+    renderWidget();
+    return () => {
+      if (widgetIdRef.current) {
+        window.turnstile?.remove?.(widgetIdRef.current);
+        widgetIdRef.current = null;
+      }
+    };
+  }, [renderWidget]);
+
   useEffect(() => {
     if (state.ok) {
       formRef.current?.reset();
-      // @ts-expect-error turnstile injected by the Cloudflare script
-      window.turnstile?.reset?.();
+      if (widgetIdRef.current) {
+        window.turnstile?.reset?.(widgetIdRef.current);
+      }
     }
   }, [state]);
 
@@ -107,15 +154,11 @@ export function ContactForm({
       {siteKey && (
         <>
           <Script
-            src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
             strategy="afterInteractive"
+            onReady={renderWidget}
           />
-          <div
-            className="cf-turnstile"
-            data-sitekey={siteKey}
-            data-theme="light"
-            style={{ marginBottom: 16 }}
-          />
+          <div ref={widgetRef} style={{ marginBottom: 16 }} />
         </>
       )}
       <SubmitButton />
