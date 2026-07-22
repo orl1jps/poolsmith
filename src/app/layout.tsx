@@ -22,7 +22,7 @@ const openSans = Open_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — Pool Cleaning & Service in the Daytona Beach Area`,
+    default: `${site.name}: Pool Cleaning & Service in the Daytona Beach Area`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: site.name,
-    title: `${site.name} — Pool Cleaning & Service`,
+    title: `${site.name}: Pool Cleaning & Service`,
     description: site.description,
     url: site.url,
     locale: "en_US",

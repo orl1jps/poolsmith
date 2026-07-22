@@ -24,7 +24,7 @@ export default function PaymentsPage() {
             <h2 className={styles.heading}>Pay Your Bill Online</h2>
             <p>
               Paying your Pool Smith bill is quick and secure. Enter the amount you&apos;d
-              like to pay, your details, and your card information — we&apos;ll email you a
+              like to pay, your details, and your card information. We&apos;ll email you a
               receipt right away.
             </p>
             <ul className={styles.points}>
@@ -34,7 +34,7 @@ export default function PaymentsPage() {
               </li>
               <li>
                 <Icon name="check" size={20} className={styles.icon} />
-                <span>Pay any amount — invoices, deposits or balances</span>
+                <span>Pay any amount: invoices, deposits or balances</span>
               </li>
               <li>
                 <Icon name="mail" size={20} className={styles.icon} />

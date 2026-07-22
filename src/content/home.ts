@@ -33,14 +33,14 @@ export const serviceHighlights: IconBox[] = [
     icon: "pool",
     title: "Residential Pool Service",
     description:
-      "A swimming pool should be enjoyed — why ruin the fun with constant maintenance? Our professionals give you peace of mind with a long list of residential pool services, keeping your pool clean and healthy for you and your family.",
+      "A swimming pool should be enjoyed. Why ruin the fun with constant maintenance? Our professionals give you peace of mind with a long list of residential pool services, keeping your pool clean and healthy for you and your family.",
     href: "/pool-services/residential-pool-service",
   },
   {
     icon: "waterpolo",
     title: "Commercial Pool Service",
     description:
-      "We understand the special needs of commercial pools and can manage any problem that arises. Your pool reflects how your business views health and cleanliness — let Pool Smith keep it clean and ready for business.",
+      "We understand the special needs of commercial pools and can manage any problem that arises. Your pool reflects how your business views health and cleanliness. Let Pool Smith keep it clean and ready for business.",
     href: "/pool-services/commercial-pool-service",
   },
   {
@@ -63,7 +63,7 @@ export const serviceThumbs: ServiceThumb[] = [
   {
     title: "Maintenance",
     description:
-      "Hiring a professional pool service protects one of your most valuable investments — your pool! Let us do the heavy lifting and keep it sparkling all season.",
+      "Hiring a professional pool service protects one of your most valuable investments, your pool! Let us do the heavy lifting and keep it sparkling all season.",
     image: "/images/uploads/2016/11/category-img-01.jpg",
     href: "/pool-services/pool-maintenance",
   },
@@ -77,7 +77,7 @@ export const serviceThumbs: ServiceThumb[] = [
   {
     title: "Leak Detection",
     description:
-      "We've got the knowledge to stop leaks fast — around the skimmer, drain or tile. Contact us so we can stop leaks from your pool.",
+      "We've got the knowledge to stop leaks fast, around the skimmer, drain or tile. Contact us so we can stop leaks from your pool.",
     image: "/images/uploads/2019/10/pool-leak-service-florida.jpg",
     href: "/pool-services/leak-detection",
   },
@@ -154,7 +154,7 @@ export const whyChooseUs: { icon: IconName; title: string; description: string }
     icon: "handshake",
     title: "Licensed & Insured",
     description:
-      "We provide a level of excellence unparalleled in the pool service industry — a full-service maintenance and repair company specializing in residential and commercial pools, spas and fountains.",
+      "We provide a level of excellence unparalleled in the pool service industry, a full-service maintenance and repair company specializing in residential and commercial pools, spas and fountains.",
   },
   {
     icon: "wrench",

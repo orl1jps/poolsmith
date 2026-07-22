@@ -22,7 +22,7 @@ import styles from "./about.module.css";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Pool Smith is a family-owned pool service company serving the Daytona Beach area and Volusia County, Florida — maintenance, repairs, renovations and more.",
+    "Pool Smith is a family-owned pool service company serving the Daytona Beach area and Volusia County, Florida: maintenance, repairs, renovations and more.",
   alternates: { canonical: "/about" },
 };
 

@@ -14,7 +14,7 @@ export const maintenanceBoxes: {
     icon: "handshake",
     title: "Advice By Phone",
     description:
-      "Our friendly, experienced office staff is ready to help answer your questions — from water chemistry issues to maintenance and service.",
+      "Our friendly, experienced office staff is ready to help answer your questions, from water chemistry issues to maintenance and service.",
   },
   {
     icon: "wrench",
@@ -32,7 +32,7 @@ export const maintenanceBoxes: {
     icon: "test-tube",
     title: "Water Analysis",
     description:
-      "Precise testing and balancing keeps your water safe, clear and comfortable — no guesswork, no fluctuating chemistry.",
+      "Precise testing and balancing keeps your water safe, clear and comfortable: no guesswork, no fluctuating chemistry.",
   },
 ];
 

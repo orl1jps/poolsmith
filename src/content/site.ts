@@ -6,7 +6,7 @@ export const site = {
   legalName: "Pool Smith Services",
   tagline: "Everything we do helps people live healthier lives.",
   description:
-    "Professional residential & commercial pool services in the Daytona Beach area — cleaning, maintenance, equipment repair, green-pool clean-ups and more.",
+    "Professional residential & commercial pool services in the Daytona Beach area: cleaning, maintenance, equipment repair, green-pool clean-ups and more.",
   // Real business contact (from theme options header bar).
   phoneDisplay: "844-985-POOL (7665)",
   phone: "844-985-7665",

@@ -47,7 +47,7 @@ export const tipPosts: TipPost[] = [
     dateLabel: "November 22, 2016",
     image: "/images/uploads/2016/11/block-bg-2.jpg",
     excerpt:
-      "DE filters, cartridges, seals, O-rings and a full safety inspection — everything included in our Spring Special.",
+      "DE filters, cartridges, seals, O-rings and a full safety inspection, everything included in our Spring Special.",
     paragraphs: springMaintenance,
   },
 ];

@@ -20,7 +20,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     metaDescription: `A swimming pool can provide the perfect backyard getaway for you and your family. Pools are not only a great place to relax and spend time together, but`,
     image: "/images/uploads/2017/05/img-service-residential.jpg",
     intro: [
-      `A swimming pool can provide the perfect backyard getaway for you and your family. Pools are not only a great place to relax and spend time together, but also a wonderful way to stay in shape and enjoy better health. Pool Smith can help you enjoy your swimming pool even more with our residential pool service—we’ll take care of pool cleaning, pool maintenance, and even pool opening and closing so your swimming pool will be ready to use whenever you want it.`,
+      `A swimming pool can provide the perfect backyard getaway for you and your family. Pools are not only a great place to relax and spend time together, but also a wonderful way to stay in shape and enjoy better health. Pool Smith can help you enjoy your swimming pool even more with our residential pool service, we’ll take care of pool cleaning, pool maintenance, and even pool opening and closing so your swimming pool will be ready to use whenever you want it.`,
     ],
     blocks: [
       { heading: `Our Residential Pool Services`, bullets: [`Repairs`, `Renovations`, `Equipment Install`, `Interior Pool Surface`, `Pressure Wash`, `Pool Tile`, `Pool Maintenance`, `Pool Automation`, `Pool Inspections`, `Pool Openings & Closings`, `Filter Repair`] },

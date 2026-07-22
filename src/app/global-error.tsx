@@ -25,7 +25,7 @@ export default function GlobalError({
         <div style={{ textAlign: "center", padding: 24, maxWidth: 460 }}>
           <h1 style={{ color: "#005395", marginBottom: 8 }}>Something went wrong</h1>
           <p style={{ color: "#5a6670" }}>
-            Sorry — an unexpected error occurred. Please try again, or call us at{" "}
+            Sorry, an unexpected error occurred. Please try again, or call us at{" "}
             <a href="tel:8449857665" style={{ color: "#005395" }}>
               844-985-7665
             </a>

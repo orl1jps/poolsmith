@@ -19,7 +19,7 @@ export default function TestimonialsPage() {
       <section className="section">
         <div className="container">
           <p className="lead text-center" style={{ maxWidth: 720, margin: "0 auto 50px" }}>
-            Don&apos;t just take our word for it — here&apos;s what our customers have to
+            Don&apos;t just take our word for it, here&apos;s what our customers have to
             say about working with Pool Smith.
           </p>
           <div className={styles.grid}>

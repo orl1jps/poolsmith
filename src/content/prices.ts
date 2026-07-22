@@ -5,7 +5,7 @@
 import type { Plan } from "@/components/PlanTable";
 
 export const pricesIntro =
-  "We provide quality servicing of all pools on an ongoing, regular basis, and we're committed to giving every customer excellent value for money. We don't add unnecessary chemicals — keeping your costs down.";
+  "We provide quality servicing of all pools on an ongoing, regular basis, and we're committed to giving every customer excellent value for money. We don't add unnecessary chemicals, keeping your costs down.";
 
 const sharedPlanFeatures = [
   "Test the pool",

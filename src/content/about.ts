@@ -13,11 +13,11 @@ export const aboutImage = "/images/uploads/2016/11/about-img-03.jpg";
 export const aboutColumns: { heading: string; text: string }[] = [
   {
     heading: "Leading By Example",
-    text: "Pool Smith is known as a leading swimming pool service company across the Daytona Beach area — staying at the forefront of industry best practices and the latest technological advancements in pool care.",
+    text: "Pool Smith is known as a leading swimming pool service company across the Daytona Beach area, staying at the forefront of industry best practices and the latest technological advancements in pool care.",
   },
   {
     heading: "We Are Professional",
-    text: "Have you ever called for a service and the technician shows up with a messy vehicle, a bad attitude, or acts like they would rather be somewhere else? We have too — and we built Pool Smith to be the opposite.",
+    text: "Have you ever called for a service and the technician shows up with a messy vehicle, a bad attitude, or acts like they would rather be somewhere else? We have too, and we built Pool Smith to be the opposite.",
   },
   {
     heading: "Why Choose Us Over Our Competitors?",

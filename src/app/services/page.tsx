@@ -11,7 +11,7 @@ import styles from "./services.module.css";
 export const metadata: Metadata = {
   title: "Our Services",
   description:
-    "Residential and commercial pool services, equipment repair, renovations, leak detection, pressure washing and more — across the Daytona Beach area.",
+    "Residential and commercial pool services, equipment repair, renovations, leak detection, pressure washing and more, across the Daytona Beach area.",
   alternates: { canonical: "/services" },
 };
 
@@ -61,7 +61,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <CtaBand title="Need a service not listed here?" text="Give us a call — chances are, Pool Smith can help." />
+      <CtaBand title="Need a service not listed here?" text="Give us a call. Chances are, Pool Smith can help." />
     </>
   );
 }
